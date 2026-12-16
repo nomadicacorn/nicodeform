@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NICODE FORM Creative Studio</title>
+<meta name="claude:search" content="패션 브랜드 특화 디지털 크리에이티브 스튜디오의 포트폴리오 웹사이트. 아트 디렉션, 이미지 보정, AI 이미지 제작, 이커머스 상세페이지, 제작 자동화, AX(AI 전환) 서비스를 소개하고 AI 패션 에디토리얼 시리즈, AI 모델,  모션 클립을 프로젝트 그리드와 상세 페이지로 보여 준다. 짙은 밤하늘색 바탕에 굵은 콘덴스드 산세리프 제목을 쓴 매거진형 레이아웃이다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:#0d1520;--ink:#eef2f7;--mute:#9aa8b8;--line:#223144;--card:#152131;
+--sky:#b9d3ea;--skyink:#0d1520;--acc:#f4b6c9}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:72%;font-weight:800;line-height:1.02;margin:0;letter-spacing:-.01em}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font-family:Archivo,sans-serif;font-stretch:72%;font-weight:900;font-size:24px;text-decoration:none;margin-right:auto}
+.cta{background:var(--acc);color:var(--bg)!important;border-radius:999px;font-weight:600;padding:10px 16px!important;margin-left:6px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;padding:10px 10px;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,52px)}
+.hero h1 i{font-style:normal;color:var(--sky)}
+.hero p{font-size:17px;max-width:34em;color:var(--mute);margin:20px 0 28px}
+.intro{border-top:1px solid var(--line);padding-top:20px}.intro p{margin:0 0 12px!important;font-size:16px!important;color:var(--mute)!important}.intro b{color:var(--ink);font-weight:600}
+.stats{display:flex;gap:clamp(20px,4vw,48px);flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px}
+.stats b{display:block;font-family:Archivo,sans-serif;font-stretch:72%;font-weight:800;font-size:44px;line-height:1;color:var(--acc)}
+.stats span{font-size:14px;color:var(--mute)}
+.heromedia{position:relative;overflow:hidden;background:var(--card)}
+.heromedia video{width:100%;height:auto}
+.heromedia figcaption,.heroimg figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-size:14px;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.hero .wrap{align-items:start}
+.herostack{display:grid;gap:clamp(12px,2vw,24px)}
+.heroimg{margin:0;position:relative;overflow:hidden;background:var(--card)}
+.heroimg img{width:100%;height:auto}
+
+/* work grid */
+.sechead{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.sechead h2{font-size:clamp(34px,5vw,48px)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);background:none;border-radius:999px;padding:0 16px;min-height:44px;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--sky);color:var(--bg);border-color:var(--sky)}
+.grid{--h:340px;display:flex;flex-wrap:wrap;gap:clamp(16px,2.4vw,28px)}
+.proj{text-decoration:none;display:block;flex:var(--g) 1 calc(var(--r)*var(--h))}
+.proj .cov{aspect-ratio:var(--r);overflow:hidden;background:var(--card);position:relative}
+.proj .cov img{width:100%;height:100%;transition:transform .6s ease}
+.proj:hover .cov img{transform:scale(1.035)}
+.proj .cov em{position:absolute;top:12px;left:12px;font-style:normal;font-size:13px;background:var(--acc);color:var(--bg);padding:4px 10px;border-radius:999px}
+.proj h3{font-size:30px;margin-top:14px}
+.proj p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.proj[hidden]{display:none}
+
+/* motion */
+.motion{--h:300px;display:flex;flex-wrap:wrap;gap:clamp(10px,1.6vw,20px)}
+.motion figure{margin:0;flex:var(--g) 1 calc(var(--r)*var(--h))}
+.motion video{width:100%;aspect-ratio:var(--r);height:auto;background:var(--card)}
+.motion figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+
+/* about */
+.about{background:var(--sky);color:var(--skyink)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.about h2{font-size:clamp(34px,5vw,48px)}
+.about p{font-size:17px;max-width:36em}
+.about dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 24px;align-content:start;font-size:16px}
+.about dt{opacity:.7}.about dd{margin:0}
+.about a{color:var(--skyink)}
+.blank{opacity:.6;font-style:italic}
+footer{font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* project view */
+#project[hidden],#home[hidden]{display:none}
+.back{border:0;background:none;padding:10px 0;min-height:44px;color:var(--mute);font-size:15px}
+.phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end;margin-top:8px}
+.phead h1{font-size:clamp(48px,8vw,52px)}
+.phead .lead{font-size:18px;margin:16px 0 0}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;border-top:1px solid var(--line);padding-top:18px;margin:0}
+.meta dt{font-size:13px;color:var(--mute)}.meta dd{margin:2px 0 0}
+.pcover{margin-top:clamp(24px,4vw,48px);display:flex;justify-content:center}
+.pcover video,.pcover img{width:auto;max-width:100%;height:auto;max-height:88vh}
+.gal{columns:2;column-gap:clamp(12px,2vw,24px);margin-top:clamp(12px,2vw,24px)}
+.gal button{display:block;width:100%;border:0;padding:0;background:var(--card);margin:0 0 clamp(12px,2vw,24px);break-inside:avoid}
+.gal img{width:100%;height:auto}
+.next{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid var(--line);margin-top:24px;padding-top:28px;text-decoration:none}
+.next span{color:var(--mute);font-size:14px}
+.next h3{font-size:clamp(34px,5vw,48px)}
+.notes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,64px);margin-top:clamp(32px,5vw,64px);padding-top:28px;border-top:1px solid var(--line)}
+.notes h2{font-size:clamp(28px,4vw,40px)}
+.notes ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.notes li{font-size:16px}.notes li b{display:block;color:var(--sky);font-weight:600;margin-bottom:2px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:20px}
+.steps div{background:var(--card);padding:14px;font-size:14px;color:var(--mute)}
+.steps b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+@media(max-width:860px){.notes{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.next img{width:min(160px,30vw);height:auto}
+
+/* lightbox */
+dialog{border:0;padding:0;max-width:100vw;max-height:100vh;width:100vw;height:100%;background:rgba(10,10,10,.96);color:#fff}
+dialog::backdrop{background:rgba(10,10,10,.96)}
+dialog .lb{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:12px 16px}
+dialog .top{display:flex;justify-content:space-between;align-items:center;font-size:14px;opacity:.8}
+dialog .stage{display:grid;place-items:center;min-height:0}
+dialog .stage img{max-height:100%;max-width:100%;object-fit:contain}
+dialog .ctl{display:flex;justify-content:center;gap:12px;padding-top:10px}
+dialog button{background:rgba(255,255,255,.1);border:0;border-radius:999px;min-width:44px;min-height:44px;padding:0 18px;color:#fff}
+
+.kicker{font-size:14px!important;color:var(--acc)!important;margin:0 0 16px!important}
+.hero h1 i{display:block;font-size:.5em;line-height:1.15;margin-top:12px}
+.svc{border-top:1px solid var(--line)}
+.svc article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px 32px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:clamp(28px,3.6vw,40px)}
+.svc h3 small{display:block;font-family:Inter,sans-serif;font-stretch:100%;font-weight:500;font-size:15px;color:var(--mute);letter-spacing:0;margin-top:6px}
+.svc p{margin:0;color:var(--mute)}
+.svc a{font-size:15px;color:var(--acc);white-space:nowrap;text-decoration:none;padding:10px 0}
+.svc .soon{font-size:14px;color:var(--mute);white-space:nowrap}
+.mail{font-size:18px;font-weight:600}
+.copy{margin-top:10px;border:1px solid var(--skyink);background:none;color:var(--skyink);border-radius:999px;min-height:44px;padding:0 16px;font-size:15px}
+header{padding-inline:max(5vw,16px)}
+header .wrap{flex-wrap:wrap;height:auto;min-height:60px}
+nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav a{flex:none}
+
+@media(max-width:700px){.svc article{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){
+ .hero .wrap,.about .wrap,.phead{grid-template-columns:minmax(0,1fr)}
+ .herostack{display:contents}
+ .heroimg{order:-1}
+}
+@media(max-width:520px){.gal{columns:1}nav a{padding:10px 6px;font-size:14px}.logo{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.proj .cov img{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo" href="#">NICODE FORM</a>
+</div></header>
+
+<main id="home">
+ <section class="band hero"><div class="wrap">
+  <div>
+   <h1>Fashion. Digital. AI.<br><i>Creative solutions for modern fashion brands.</i></h1>
+   <p>브랜드를 위한 비주얼 기획부터 AI 이미지 제작, 이커머스 디자인까지.</p>
+   <div class="intro"><p><b>10년 이상의 패션 산업</b>에 대한 실무 경험을 바탕으로 브랜드의 <b>비주얼 아이덴티티</b>와 <b>이커머스 콘텐츠</b>를 제작합니다. <b>디자인과 AI 기술</b>을 결합하여 브랜드 이미지의 완성도와 콘텐츠 제작의 효율성을 함께 높입니다.</p><p><b>포멀부터 캐주얼까지</b> 다양한 패션 브랜드와 <b>가방·잡화, 아동복</b> 브랜드의 <b>AI 컨셉 촬영 이미지, 숏폼, 호리존, 고스트컷</b> 작업을 진행했습니다.</p></div>
+  </div>
+  <div class="herostack">
+  <figure class="heroimg"><img src="img/weightless-15.webp" alt="Weightless, AI editorial" width="816" height="1088"><figcaption>Weightless, AI editorial</figcaption></figure>
+  <figure class="heromedia" style="margin:0">
+   <video id="herovid" src="vid/weightless.mp4" poster="vid/weightless.webp" muted loop playsinline autoplay></video>
+   <figcaption>Weightless, AI motion</figcaption>
+  </figure>
+  </div>
+ </div></section>
+
+ <section class="band" id="services" style="padding-top:0"><div class="wrap">
+  <div class="sechead"><h2>Services</h2></div>
+  <div class="svc" id="svc"></div>
+ </div></section>
+
+ <section class="band" id="work" style="padding-top:0"><div class="wrap">
+  <div class="sechead">
+   <h2>AI Studio, selected series</h2>
+   <div class="chips" id="chips" role="group" aria-label="카테고리"></div>
+  </div>
+  <div class="grid all" id="grid"></div>
+ </div></section>
+
+ <section class="band" id="motion" style="padding-top:0"><div class="wrap">
+  <div class="sechead"><h2>AI motion</h2></div>
+  <div class="motion" id="motionGrid"></div>
+ </div></section>
+
+ <section class="band about" id="about"><div class="wrap">
+  <div>
+   <h2>Where fashion meets technology.</h2>
+  </div>
+  <dl id="contact">
+   <dt>Studio</dt><dd>NICODE FORM Creative Studio</dd>
+   <dt>Role</dt><dd>AI Creative Technologist</dd>
+   <dt>Brands</dt><dd>포멀·캐주얼 패션, 가방·잡화, 아동복</dd>
+   <dt>Works</dt><dd>AI 컨셉 촬영, 숏폼, 호리존, 고스트컷</dd>
+   <dt>Contact</dt><dd>프로젝트 문의<br><a href="mailto:nicode.form@gmail.com" class="mail">nicode.form@gmail.com</a><br><button type="button" id="copy" class="copy">이메일 복사</button></dd>
+  </dl>
+ </div></section>
+</main>
+
+<main id="project" class="band" hidden><div class="wrap" id="pbody"></div></main>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+ <span>© 2026 NICODE FORM</span>
+ <a href="#">맨 위로</a>
+</div></footer>
+
+<dialog id="lb"><div class="lb">
+ <div class="top"><span id="lbcap"></span><button id="lbx" aria-label="닫기">닫기</button></div>
+ <div class="stage"><img id="lbimg" alt=""></div>
+ <div class="ctl"><button id="lbp" aria-label="이전">← 이전</button><button id="lbn" aria-label="다음">다음 →</button></div>
+</div></dialog>
+
+<script>
+{
+const P=[
+ {id:'weightless',t:'Weightless',cat:'판타지',n:15,vid:'weightless',cover:15,r:.75,
+  lead:'중력이 풀린 오후, 파스텔 무드의 판타지 에디토리얼.',
+  role:'컨셉, 스타일링, 이미지·모션 생성',mood:'파스텔 핑크, 민트, 별빛',notes:[['시점', '셀카 앵글과 광각으로 떠 있는 거리감'], ['스타일링', '손뜨개 니트, 플리츠, 데님 레이어드'], ['세계관', '창밖의 우주와 안개 낀 초원']]},
+ {id:'commute',t:'Winter Commute',cat:'스트리트',n:14,vid:'commute',cover:1,r:1.031,
+  lead:'겨울 출근길을 필름 스냅처럼 담은 스트리트 시리즈.',
+  role:'컨셉, 로케이션 설계, 이미지·모션 생성',mood:'브라운 스웨이드, 파우더 블루, 회색 도시',notes:[['로케이션', '횡단보도, 지하철, 도심 대로'], ['질감', '필름 그레인과 스냅 같은 셔터감']]},
+ {id:'plumage',t:'White Plumage',cat:'아방가르드',n:6,vid:'plumage',cover:1,r:.716,
+  lead:'흰색 하나로 질감을 쌓은 아방가르드 뷰티.',
+  role:'컨셉, 오브제 디렉션, 이미지·모션 생성',mood:'화이트, 블랙 배경, 클로즈업',notes:[['팔레트', '화이트 하나, 질감으로만 변주'], ['프레이밍', '오브제가 얼굴을 가리는 클로즈업'], ['모션', '화보를 짧은 캠페인 루프로 확장']]},
+ {id:'shore',t:'North Shore',cat:'스트리트',n:4,cover:2,r:1.031,
+  lead:'바람 부는 해안과 설원의 로케이션 화보.',
+  role:'컨셉, 로케이션 설계, 이미지 생성',mood:'회청색 바다, 눈, 올리브 니트',notes:[['날씨', '바람과 흐린 하늘이 주인공'], ['구도', '풍경과 클로즈업을 짝지은 펼침면']]},
+ {id:'rooms',t:'Rooms',cat:'포트레이트',n:4,cover:1,r:.56,
+  lead:'장소의 공기를 담은 실내 포트레이트.',
+  role:'컨셉, 공간 연출, 이미지 생성',mood:'자연광, 블랙 니트, 종이 더미',notes:[['공간', '정돈되지 않은 작업실과 침실'], ['빛', '창으로 드는 자연광 하나']]},
+ {id:'model',t:'AI Model',cat:'AI 모델링',n:8,cover:1,r:.56,
+  lead:'브랜드 무드에 맞춰 AI로 설계한 가상 모델.',
+  notes:[['캐스팅','외모, 헤어, 분위기를 설정해 만든 가상 모델'],['컷','컴프 카드용 정면 프로필과 에디토리얼 포트레이트'],['라이팅','자연광 클로즈업으로 피부와 소재 질감까지']]}
+];
+const M=[
+ {v:'weightless',c:'Weightless',r:1},{v:'drift',c:'Weightless, drift',r:1},
+ {v:'commute',c:'Winter Commute',r:.755},{v:'plumage',c:'White Plumage',r:.717},
+ {v:'train',c:'On the Train, AI model',r:.667}
+];
+const pad=i=>String(i).padStart(2,'0');
+const src=(p,i)=>`img/${p.id}-${pad(i)}.webp`;
+const total=P.reduce((s,p)=>s+p.n,0);
+const $=s=>document.querySelector(s);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+
+const S=[
+ {id:'art-direction',t:'Art Direction',k:'비주얼·촬영 기획',d:'브랜드 비주얼 컨셉 기획, 시즌 테마, 무드보드, 촬영 컨셉 기획',w:1},
+ {id:'retouching',t:'Image Retouching',k:'패션 이미지 보정',d:'패션 화보와 상품 이미지의 컬러, 피부, 소재 디테일 보정'},
+ {id:'ai-studio',t:'AI Studio',k:'AI 이미지 제작·편집',d:'AI 모델, AI 컨셉 촬영, 이미지 변형, AI 고스트컷 제작',w:1},
+ {id:'e-commerce',t:'E-commerce',k:'상세페이지·커머스 디자인',d:'패션 상품 상세페이지 디자인, 이미지 레이아웃, HTML 퍼블리싱'},
+ {id:'automation',t:'Automation',k:'콘텐츠 제작 자동화',d:'이미지 일괄 처리, 상세페이지 자동 생성, 디자인 템플릿 및 제작 워크플로우 구축'},
+ {id:'ax',t:'AX Service',k:'AI 전환 컨설팅',d:'콘텐츠 제작 프로세스 진단, AI 도입 로드맵과 워크플로우 설계, 실무팀 AI 툴 교육'}
+];
+$('#svc').innerHTML=S.map(x=>`<article id="${x.id}"><h3>${x.t}<small>${x.k}</small></h3><p>${x.d}</p></article>`).join('');
+$('#copy').onclick=async e=>{try{await navigator.clipboard.writeText('nicode.form@gmail.com');e.target.textContent='복사됨'}catch{e.target.textContent='nicode.form@gmail.com'}};
+const cats=['전체',...new Set(P.map(p=>p.cat))];
+$('#chips').innerHTML=cats.map((c,i)=>`<button type="button" id="chip-${i}" data-c="${c}" aria-pressed="${i===0}">${c}</button>`).join('');
+$('#grid').innerHTML=P.map(p=>`<a class="proj" href="#${p.id}" data-c="${p.cat}" style="--r:${p.r};--g:${p.r*100}">
+ <div class="cov"><img src="${src(p,p.cover)}" alt="${p.t} 대표 이미지" loading="lazy"><em>${p.cat}</em></div>
+ <h3>${p.t}</h3><p>${p.n}컷${p.vid?' · 모션 포함':''}</p></a>`).join('');
+$('#chips').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ for(const x of $('#chips').children)x.setAttribute('aria-pressed',x===b);
+ $('#grid').classList.toggle('all',b.dataset.c==='전체');
+ for(const a of document.querySelectorAll('.proj'))a.hidden=!(b.dataset.c==='전체'||a.dataset.c===b.dataset.c);
+});
+
+$('#motionGrid').innerHTML=M.map(m=>`<figure style="--r:${m.r};--g:${m.r*100}"><video src="vid/${m.v}.mp4" poster="vid/${m.v}.webp" muted loop playsinline preload="none"></video><figcaption>${m.c}</figcaption></figure>`).join('');
+
+const io=new IntersectionObserver(es=>{for(const e of es){const v=e.target;
+ if(e.isIntersecting&&!reduce)v.play().catch(()=>{});else v.pause();}},{threshold:.25});
+const watch=()=>document.querySelectorAll('video').forEach(v=>io.observe(v));
+if(reduce){const h=$('#herovid');h.removeAttribute('autoplay');h.pause();}
+
+/* lightbox */
+let list=[],cur=0;
+const lb=$('#lb');
+const show=()=>{$('#lbimg').src=list[cur];$('#lbcap').textContent=`${cur+1} / ${list.length}`};
+const step=d=>{cur=(cur+d+list.length)%list.length;show()};
+$('#lbp').onclick=()=>step(-1);$('#lbn').onclick=()=>step(1);$('#lbx').onclick=()=>lb.close();
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+lb.addEventListener('click',e=>{if(e.target.classList.contains('stage'))lb.close()});
+
+/* routing */
+function route(){
+ const id=location.hash.slice(1);const p=P.find(x=>x.id===id);
+ $('#home').hidden=!!p;$('#project').hidden=!p;
+ if(!p){if(id){const el=document.getElementById(id);if(el)el.scrollIntoView()}return}
+ const nx=P[(P.indexOf(p)+1)%P.length];
+ list=Array.from({length:p.n},(_,i)=>src(p,i+1));
+ $('#pbody').innerHTML=`<button class="back" id="back" type="button">← 전체 작업</button>
+ <div class="phead"><div><h1>${p.t}</h1><p class="lead">${p.lead}</p></div>
+ <dl class="meta"><div><dt>카테고리</dt><dd>${p.cat}</dd></div><div><dt>연도</dt><dd>2026</dd></div></dl></div>
+ <div class="pcover">${p.vid?`<video src="vid/${p.vid}.mp4" poster="vid/${p.vid}.webp" muted loop playsinline autoplay></video>`:`<img src="${src(p,p.cover)}" alt="${p.t} 대표 이미지">`}</div>
+ <section class="notes"><h2>Direction notes</h2><div><ul>${p.notes.map(([h,t])=>`<li><b>${h}</b>${t}</li>`).join('')}</ul></div></section>
+ <div class="gal">${list.map((s,i)=>`<button type="button" data-i="${i}" aria-label="${p.t} ${i+1}번 크게 보기"><img src="${s}" alt="${p.t} ${i+1}" loading="lazy"></button>`).join('')}</div>
+ <a class="next" href="#${nx.id}"><div><span>다음 시리즈</span><h3>${nx.t}</h3></div><img src="${src(nx,nx.cover)}" alt=""></a>`;
+ $('#back').onclick=()=>{location.hash='work'};
+ $('.gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;show();lb.showModal()});
+ if(reduce){const v=$('.pcover video');if(v){v.removeAttribute('autoplay');v.pause()}}
+ scrollTo(0,0);watch();
+}
+addEventListener('hashchange',route);
+route();watch();
+}
+</script>
+</body>
+</html>
